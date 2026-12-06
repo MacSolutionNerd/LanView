@@ -20,6 +20,8 @@
 > **Coming soon.** LanView isn't out yet, and there is nothing to download here. Watch this repository to
 > hear the moment it is.
 
+**Website:** [macsolutionnerd.github.io/LanView](https://macsolutionnerd.github.io/LanView/)
+
 ## Give your Mac more room
 
 Your MacBook's screen is never big enough. LanView makes a tablet you already own into an extra screen
